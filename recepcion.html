@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Recepción</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Recepción</h1>
+
+        <form action="confirmacion.html" method="GET">
+
+            <label>Nombre completo</label>
+            <input type="text" name="nombre" required>
+
+            <label>Fecha de reserva</label>
+            <input type="date" name="fecha" required>
+
+            <label>Hora</label>
+            <input type="time" name="hora" required>
+
+            <label>Número de personas</label>
+            <select name="personas">
+                <option value="1">1 persona</option>
+                <option value="2">2 personas</option>
+                <option value="3">3 personas</option>
+                <option value="4">4 personas</option>
+                <option value="5+">5 o más</option>
+            </select>
+
+            <button type="submit">Confirmar Reserva</button>
+        </form>
+    </div>
+</body>
+</html>

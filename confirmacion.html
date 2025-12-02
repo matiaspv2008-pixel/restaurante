@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Confirmación</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        window.onload = () => {
+            const url = new URL(window.location);
+            document.getElementById("nombre").innerText = url.searchParams.get("nombre");
+            document.getElementById("fecha").innerText = url.searchParams.get("fecha");
+            document.getElementById("hora").innerText = url.searchParams.get("hora");
+            document.getElementById("personas").innerText = url.searchParams.get("personas");
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <h1>Reserva Confirmada</h1>
+        <p><strong>Nombre:</strong> <span id="nombre"></span></p>
+        <p><strong>Fecha:</strong> <span id="fecha"></span></p>
+        <p><strong>Hora:</strong> <span id="hora"></span></p>
+        <p><strong>Personas:</strong> <span id="personas"></span></p>
+
+        <button onclick="window.location.href='index.html'">Volver al Inicio</button>
+    </div>
+</body>
+</html>
